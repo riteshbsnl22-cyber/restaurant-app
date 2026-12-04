@@ -1,0 +1,58 @@
+:root {
+  --ink: #1f2a24;
+  --muted: #5d6b63;
+  --green: #2f6b3f;
+  --green-dark: #22522f;
+  --accent: #c8642b;
+  --line: #d9d4c7;
+  --paper: #ffffff;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--paper); color: var(--ink); }
+h1, h2, h3, h4, h5 { font-family: Georgia, "Times New Roman", serif; letter-spacing: 0.2px; }
+.app { max-width: 960px; margin: 0 auto; padding: 16px; }
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 10px 0 14px; border-bottom: 2px solid var(--ink); }
+.nav a { text-decoration: none; color: var(--ink); margin-left: 22px; font-size: 14px; text-transform: uppercase; letter-spacing: 1.5px; }
+.nav a:hover { color: var(--accent); }
+.nav .brand { margin: 0; font-size: 22px; font-style: italic; text-transform: none; letter-spacing: 0; }
+.hero { position: relative; height: 170px; overflow: hidden; margin-top: 14px; }
+.hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-tag { position: absolute; left: 30px; top: 52px; background: var(--paper); color: var(--ink); padding: 10px 18px; font-size: 15px; font-style: italic; border: 2px solid var(--ink); }
+.tagline { margin: 0; padding: 20px 4px 0; color: var(--muted); font-size: 16px; line-height: 1.6; }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 18px 4px 28px; border-bottom: 1px solid var(--line); }
+.feature { border-top: 3px solid var(--green); padding-top: 10px; }
+.feature h4 { margin: 0 0 8px; font-size: 17px; }
+.feature p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+.btn { display: inline-block; background: transparent; color: var(--green); border: 2px solid var(--green); padding: 8px 16px; font: 600 13px Georgia, serif; cursor: pointer; text-decoration: none; letter-spacing: 0.5px; }
+.btn:hover { background: var(--green); color: #fff; }
+.panel { padding: 24px 4px 30px; margin-top: 10px; }
+.panel h2 { margin-top: 0; font-size: 28px; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+.menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.card { background: var(--paper); padding: 12px; border: 1px solid var(--line); }
+.card img { width: 100%; height: 130px; object-fit: cover; border: 1px solid var(--line); }
+.card h3 { margin: 10px 0 4px; font-size: 17px; }
+.desc { font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+.price { font-weight: 700; margin: 0 0 10px; color: var(--accent); font-size: 16px; }
+.hours-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0; border: 1px solid var(--line); }
+.hour { padding: 12px 10px; border-right: 1px solid var(--line); }
+.hour:last-child { border-right: 0; }
+.hour h5 { margin: 0 0 8px; font-size: 11px; letter-spacing: 1px; color: var(--green); }
+.hour p { margin: 2px 0; font-size: 12px; }
+.order-form { display: grid; gap: 12px; max-width: 460px; }
+.order-form label { display: grid; gap: 4px; font-size: 13px; font-weight: 700; }
+.order-form input, .order-form textarea { padding: 8px; border: 1px solid var(--ink); background: #fff; font: 14px Georgia, serif; }
+.total { font-size: 15px; border-top: 1px dashed var(--ink); padding-top: 10px; }
+.error { color: #a32020; }
+.success { text-align: center; border: 2px solid var(--green); }
+@media (max-width: 700px) {
+  .features, .menu-grid { grid-template-columns: 1fr; }
+  .hours-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Sign up / sign in / account pages */
+.auth-note { font-size: 13px; color: var(--muted); margin: 4px 0; }
+.auth-note a { color: var(--green); font-weight: 700; }
+.profile { display: flex; align-items: center; gap: 16px; border: 1px solid var(--line); padding: 16px; max-width: 460px; margin: 16px 0; }
+.avatar { width: 46px; height: 46px; border-radius: 50%; background: #e4ede6; color: var(--green); display: grid; place-items: center; font-size: 20px; font-weight: 700; }
+.profile-text { flex: 1; display: grid; gap: 2px; }
+.profile-text span { font-size: 13px; color: var(--muted); }
